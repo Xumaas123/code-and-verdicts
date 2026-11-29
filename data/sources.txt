@@ -1,0 +1,6 @@
+CodeStream v2 — Mendeley Data — DOI 10.17632/n77t7z9zcr.2 — CC BY 4.0
+Notice : https://data.mendeley.com/datasets/n77t7z9zcr/2
+submission_data.csv : https://data.mendeley.com/public-files/datasets/n77t7z9zcr/files/e2fe6086-8771-4fce-a136-669a48fbdf6e/file_downloaded
+problem_data.csv : https://data.mendeley.com/public-files/datasets/n77t7z9zcr/files/045eb579-993f-4d81-9802-90a22e3c14d6/file_downloaded
+Documentation des champs : https://data.mendeley.com/public-files/datasets/n77t7z9zcr/files/d0e6d83e-02f9-4423-8ce3-c2217ebd16ed/file_downloaded
+Les CSV locaux sont les versions UTF-8 vérifiées qui ont été choisies pour le projet.
